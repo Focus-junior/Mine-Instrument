@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mine Instrument — Instruments for every player</title>
+  <meta name="description" content="Guitars, keyboards, drums and wind instruments for beginners, students and professionals.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">Mine <span>Instrument</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">New season arrivals</p>
+          <h1>Find the sound that is yours.</h1>
+          <p class="lead">Quality guitars, keys, drums and winds, hand-checked by musicians and ready to play the day they arrive.</p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn">Shop the collection</a>
+            <a href="#featured" class="btn btn-ghost">See bestsellers</a>
+          </div>
+        </div>
+        <!-- Put your logo at images/logo.png (PNG, SVG or JPG; change the name here if needed) -->
+        <div class="hero-art logo-slot">
+          <img src="Images/logo.jpg" alt="Mine Instrument logo"
+               onerror="this.parentElement.classList.add('empty'); this.remove();">
+        </div>
+      </div>
+    </section>
+
+    <section class="perks">
+      <div class="container perks-grid">
+        <div><strong>Free shipping</strong><span>On orders over $200</span></div>
+        <div><strong>30-day returns</strong><span>No questions asked</span></div>
+        <div><strong>Play-tested</strong><span>Every instrument checked in-house</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Bestsellers</h2>
+          <a href="shop.html" class="link">View all →</a>
+        </div>
+        <div class="grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop by family</h2>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>  
+
+    <section class="section" id="about">
+      <div class="container about">
+        <h2>About us</h2>
+        <p>Mine Instrument started with one idea: everyone deserves an instrument that feels good to play. We work with trusted makers to bring you honest, well-tuned instruments at fair prices, whether it is your first lesson or your hundredth gig.</p>
+      </div>
+    </section>
+  </main>
+
+  <section class="section" id="contact">
+      <footer class="site-footer">
+        <div class="container">
+          <section class="section section-alt" id="contact">
+            <div class="container about">
+              <h2>Contact us</h2>
+              <p>Questions about an instrument? Message us and we'll reply as soon as we can.</p>
+              <div class="contact-actions">
+                <a class="btn" target="_blank" rel="noopener"
+                  href="https://wa.me/233540515247?text=Hello%20Mine%20Instrument%2C%20I%27d%20like%20to%20ask%20about%20an%20instrument.">
+                  Chat on WhatsApp
+                </a>
+                <a class="btn btn-ghost" href="mailto:richmondboakye247@gmail.com?subject=Enquiry%20from%20the%20website">
+                  richmondboakye247@gmail.com
+                </a>
+              </div>
+            </div>
+          </section>
+          <p>&copy; <span id="year"></span> Mine Instrument. All rights reserved.</p>
+        </div>
+      </footer>
+  </section>
+  
+
+  <!-- Cart drawer -->
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Total</span><strong id="cart-total">$0.00</strong></div>
+      <button class="btn btn-block" data-checkout>Checkout</button>
+    </div>
+  </aside>
+
+  <script src="Js/products.js"></script>
+  <script src="Js/cart.js"></script>
+  <script src="Js/home.js"></script>
+</body>
+</html>
